@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="东北大学《时空数据分析与挖掘》第二次课堂作业。">
+  <title>第二次课堂作业 · 城市订单需求预测与强化学习调度</title>
+  <link rel="stylesheet" href="../../assets/course.css">
+  <style>
+    .assignment { max-width: 850px; }
+    .assignment h2 { margin-top: 2rem; }
+    .assignment p, .assignment li { line-height: 1.8; }
+    .assignment table { border-collapse: collapse; width: 100%; }
+    .assignment th, .assignment td { padding: .5rem .7rem; text-align: left; border-bottom: 1px solid #dce6ed; }
+    .assignment code { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header><nav class="wrap bar" aria-label="课程导航">
+    <a class="brand" href="../../index.html">时空数据分析与挖掘</a>
+    <a href="../../index.html#assignments">课程作业</a>
+  </nav></header>
+  <main id="main">
+    <div class="hero"><div class="wrap">
+      <p class="eyebrow">第二次课堂作业 · 个人作业 · 20 分</p>
+      <h1>城市订单需求预测与强化学习调度</h1>
+      <p class="lead">预测城市各区域的订单需求及目的地分布，设计强化学习策略进行空车调度。</p>
+      <div class="actions"><a class="button" href="#materials">查看学生基础文件</a><a href="student/index.html">阅读运行与建模说明</a></div>
+    </div></div>
+    <div class="wrap content assignment">
+      <h2>一、问题背景</h2>
+      <p>你负责一个城市出行平台的车辆调度。乘客在不同区域发起订单，车辆完成订单后留在目的地区域。随着需求和车辆分布变化，一些区域会缺车，另一些区域则有空闲车辆。</p>
+      <p>课程提供合成订单数据、区域关系、车辆调度仿真器和评价接口。订单需求预测模型和强化学习策略由学生自行实现。</p>
+      <h2>二、订单需求预测</h2>
+      <p>使用图神经网络预测未来各时段、各出发区域的订单需求及其目的地分布。说明区域之间的关系、预测目标和数据划分。在相同的测试数据上，与一种简单预测基线比较预测误差。</p>
+      <h2>三、强化学习调度</h2>
+      <p>自行选择强化学习算法，设计状态、动作和奖励，完成策略训练与测试。调度策略应使用订单需求预测。测试决策只使用当时可获得的信息。</p>
+      <h2>四、调车效果评价</h2>
+      <p>在相同的测试场景、初始车辆和成本参数下，比较不调车和强化学习调度。不调车时，车辆仍正常接单和载客，平台关闭主动空车调度。</p>
+      <ul>
+        <li>净收益＝完成订单收入－载客运营成本－空车调度成本。</li>
+        <li>服务率＝完成订单数 ÷ 总请求数，同时报告完成订单数。</li>
+        <li>报告空车调度成本和空车调度车辆次。</li>
+      </ul>
+      <h2>五、提交与评分</h2>
+      <p>提交 PDF 报告、源代码、实验结果和运行说明，打包为 <code>学号_姓名_车辆调度作业.zip</code>。使用现有库或参考开源代码时，请注明来源。截止时间和提交入口以课程通知为准。</p>
+      <table>
+        <thead><tr><th scope="col">评分项</th><th scope="col">分值</th></tr></thead>
+        <tbody>
+          <tr><td>订单需求预测与对照实验</td><td>6</td></tr>
+          <tr><td>强化学习调度建模与实现</td><td>6</td></tr>
+          <tr><td>调车指标计算与对比</td><td>6</td></tr>
+          <tr><td>报告与复现说明</td><td>2</td></tr>
+        </tbody>
+      </table>
+      <h2 id="materials">学生基础文件</h2>
+      <p>将三个 Python 文件放在同一文件夹，六个数据文件放在其下的 <code>data</code> 文件夹。<a href="student/index.html">README</a> 包含运行方法、仿真建模和评估接口。</p>
+      <ul>
+        <li>Python 文件：<a href="student/simulator.py" download>simulator.py</a>、<a href="student/evaluate.py" download>evaluate.py</a>、<a href="student/no_rebalance.py" download>no_rebalance.py</a></li>
+        <li>订单数据：<a href="student/data/orders_train.csv.gz" download>训练集</a>、<a href="student/data/orders_validation.csv.gz" download>验证集</a>、<a href="student/data/orders_test.csv.gz" download>测试集</a></li>
+        <li>场景与区域：<a href="student/data/episodes.csv" download>episodes.csv</a>、<a href="student/data/regions.csv" download>regions.csv</a>、<a href="student/data/neighbors.csv" download>neighbors.csv</a></li>
+      </ul>
+    </div>
+  </main>
+  <footer><div class="wrap">东北大学 · 时空数据分析与挖掘</div></footer>
+</body>
+</html>

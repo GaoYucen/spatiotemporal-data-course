@@ -1,6 +1,6 @@
 {
   "course": "时空数据分析与挖掘",
-  "updated": "2026-11-17",
+  "updated": "2026-12-02",
   "lectures": [
     {
       "number": 1,
@@ -114,6 +114,15 @@
       "package": "assignments/traffic-prediction/student-package.zip",
       "task": "assignments/traffic-prediction/assignment.txt",
       "dataset_version": "METR-LA-course-20-201203-v2"
+    },
+    {
+      "id": "fleet-dispatch",
+      "title": "城市订单需求预测与强化学习调度",
+      "status": "published",
+      "published": "2026-12-02",
+      "page": "assignments/fleet-dispatch/index.html",
+      "materials": "assignments/fleet-dispatch/index.html#materials",
+      "readme": "assignments/fleet-dispatch/student/index.html"
     }
   ]
 }
