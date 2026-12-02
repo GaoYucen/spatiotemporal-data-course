@@ -122,7 +122,8 @@
       "published": "2026-12-02",
       "page": "assignments/fleet-dispatch/index.html",
       "materials": "assignments/fleet-dispatch/index.html#materials",
-      "readme": "assignments/fleet-dispatch/student/index.html"
+      "readme": "assignments/fleet-dispatch/student/index.html",
+      "package": "assignments/fleet-dispatch/student-package.zip"
     }
   ]
 }
