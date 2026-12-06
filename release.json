@@ -8,11 +8,11 @@
       "status": "published",
       "page": "lectures/01/index.html",
       "slides": "lectures/01/slides.pdf",
-      "slides_version": "v2 学生公开版",
+      "slides_version": "2026-12-06 课程学习版",
       "demo": "lectures/01/demo.html",
       "demo_title": "校园单车互动演示",
       "lab": "lectures/01/lab.zip",
-      "slides_pages": 34
+      "slides_pages": 33
     },
     {
       "number": 2,
@@ -20,7 +20,7 @@
       "status": "published",
       "page": "lectures/02/index.html",
       "slides": "lectures/02/slides.pdf",
-      "slides_version": "v5 GPS 主线学生公开版",
+      "slides_version": "2026-12-06 课程学习版",
       "demo": "lectures/02/demo.html",
       "demo_title": "时空数据算法实验台 v6",
       "lab": "lectures/02/lab.zip",
@@ -32,46 +32,74 @@
       "status": "published",
       "page": "lectures/03/index.html",
       "slides": "lectures/03/slides.pdf",
-      "slides_version": "v11 早高峰交通案例学生公开版",
+      "slides_version": "2026-12-06 课程学习版",
       "demo": "lectures/03/demo/index.html",
       "demo_title": "交通数据四算法演示",
       "lab": "lectures/03/lab.zip",
-      "slides_pages": 79
+      "slides_pages": 37
     },
     {
       "number": 4,
       "title": "预测模型基础",
-      "status": "pending"
+      "status": "published",
+      "page": "lectures/04/index.html",
+      "slides": "lectures/04/slides.pdf",
+      "slides_version": "2026-12-06 课程学习版",
+      "slides_pages": 39
     },
     {
       "number": 5,
       "title": "时空聚类算法",
-      "status": "pending"
+      "status": "published",
+      "page": "lectures/05/index.html",
+      "slides": "lectures/05/slides.pdf",
+      "slides_version": "2026-12-06 课程学习版",
+      "slides_pages": 59
     },
     {
       "number": 6,
       "title": "时空异常检测",
-      "status": "pending"
+      "status": "published",
+      "page": "lectures/06/index.html",
+      "slides": "lectures/06/slides.pdf",
+      "slides_version": "2026-12-06 课程学习版",
+      "slides_pages": 30
     },
     {
       "number": 7,
       "title": "图神经网络与时空数据",
-      "status": "pending"
+      "status": "published",
+      "page": "lectures/07/index.html",
+      "slides": "lectures/07/slides.pdf",
+      "slides_version": "2026-12-06 课程学习版",
+      "slides_pages": 81
     },
     {
       "number": 8,
       "title": "强化学习与时空优化",
-      "status": "pending"
+      "status": "published",
+      "page": "lectures/08/index.html",
+      "slides": "lectures/08/slides.pdf",
+      "slides_version": "2026-12-06 课程学习版",
+      "slides_pages": 68
     },
     {
       "number": 9,
       "title": "在线学习与优化",
-      "status": "pending"
+      "status": "published",
+      "page": "lectures/09/index.html",
+      "slides": "lectures/09/slides.pdf",
+      "slides_version": "2026-12-06 课程学习版",
+      "slides_pages": 45
     },
     {
       "number": 10,
-      "title": "多源时空数据融合",
-      "status": "pending"
+      "title": "神经组合优化与指针网络",
+      "status": "published",
+      "page": "lectures/10/index.html",
+      "slides": "lectures/10/slides.pdf",
+      "slides_version": "2026-12-06 课程学习版",
+      "slides_pages": 56
     },
     {
       "number": 11,
