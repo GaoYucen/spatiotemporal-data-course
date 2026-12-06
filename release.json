@@ -41,14 +41,22 @@
     {
       "number": 4,
       "title": "预测模型基础",
-      "status": "pending",
-      "page": "lectures/04/index.html"
+      "status": "published",
+      "page": "lectures/04/index.html",
+      "slides": "lectures/04/slides-rebuilt.pdf",
+      "slides_version": "2026-12-06 独立重制",
+      "slides_pages": 40,
+      "examples": "lectures/04/examples.zip"
     },
     {
       "number": 5,
       "title": "时空聚类算法",
-      "status": "pending",
-      "page": "lectures/05/index.html"
+      "status": "published",
+      "page": "lectures/05/index.html",
+      "slides": "lectures/05/slides-rebuilt.pdf",
+      "slides_version": "2026-12-06 独立重制",
+      "slides_pages": 40,
+      "examples": "lectures/04/examples.zip"
     },
     {
       "number": 6,
