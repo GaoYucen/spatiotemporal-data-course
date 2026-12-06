@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="东北大学《时空数据分析与挖掘》期末大作业任务书、参考选题和提交入口。">
+  <title>期末大作业 · 时空数据分析与挖掘</title>
+  <link rel="stylesheet" href="../../assets/course.css">
+  <style>
+    .assignment { max-width: 850px; }
+    .assignment h2 { margin-top: 2rem; }
+    .assignment h3 { margin-top: 1.5rem; }
+    .assignment p { line-height: 1.8; }
+    .assignment table { border-collapse: collapse; width: 100%; margin-bottom: 1rem; }
+    .assignment th, .assignment td { padding: .5rem .7rem; text-align: left; vertical-align: top; border-bottom: 1px solid #dce6ed; }
+    .assignment th:first-child, .assignment td:first-child { width: 23%; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header><nav class="wrap bar" aria-label="课程导航">
+    <a class="brand" href="../../index.html">时空数据分析与挖掘</a>
+    <a href="../../index.html#assignments">课程作业</a>
+  </nav></header>
+  <main id="main">
+    <div class="hero"><div class="wrap">
+      <p class="eyebrow">自行组队，每组 4 人 · 50 分</p>
+      <h1>期末大作业</h1>
+      <p>截止时间为 2026 年 12 月 22 日中午 12:00（北京时间）。每组提交一个不超过 100 MB 的 ZIP 压缩包。</p>
+      <div class="actions"><a class="button" href="https://wj.qq.com/s2/28957873/n94d/">提交大作业</a><a href="assignment.docx" download="期末大作业任务书.docx">下载 Word 任务书</a></div>
+    </div></div>
+    <div class="wrap content assignment">
+      <p>本次大作业满分 50 分。同学们自行组队，每组 4 人，自主确定研究选题，使用真实的大规模公开数据集，自行设计并实现方法，完成所选任务。同一方向可以有多个小组选择。</p>
+      <h2>一、选题说明</h2>
+      <p>以下五个选题仅供参考。各组可结合兴趣和数据特点，自由调整研究问题，也可以选择其他与时空数据分析与挖掘相关的开放性选题。参考论文用于了解任务和寻找思路，不要求复现论文方法，也不要求设置对比基线。</p>
+      <h3>1. 时空预测</h3>
+      <p>道路上不同位置的交通状态随时间变化，也会相互影响。给定多个道路监测点过去一段时间的速度或流量，预测这些位置未来一段时间的交通状态。请自行确定预测目标和时间范围，设计能够利用时间变化与空间关系的预测方法。</p>
+      <p>数据参考： PEMS-BAY、METR-LA 等交通预测研究使用的真实数据集。采用完整的公开基准数据及合理的数据划分，保留多站点、连续时段的时空信息。</p>
+      <p><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/e4a04155055153f18b93824825cd6e3d-Abstract-Conference.html">参考论文：ST-TTC，NeurIPS 2025</a>　<a href="https://github.com/liyaguang/DCRNN">数据入口</a></p>
+      <h3>2. 下一地点推荐</h3>
+      <p>用户访问地点的选择与个人习惯、近期活动和出行时间有关。给定用户截至当前的历史签到记录，包括访问地点和时间，预测其下一次可能访问的地点，输出候选地点的排序列表。请自行设计推荐方法，并用后续真实访问记录评价推荐结果。</p>
+      <p>数据参考： Foursquare 等位置推荐研究使用的真实签到数据集。保留大量用户、地点和连续访问记录，明确推荐的候选地点范围。</p>
+      <p><a href="https://arxiv.org/abs/2506.01375">参考论文：GNPR-SID，KDD 2025</a>　<a href="https://github.com/wds1996/GNPR-SID">作者项目与数据说明</a></p>
+      <h3>3. 行程时间估计</h3>
+      <p>相同起终点之间的出行，在不同时间可能需要不同的耗时。给定起点、终点、出发时间等出发时可获得的信息，估计一趟行程需要多长时间。请基于真实出行记录设计估计方法，以实际到达时间与出发时间的差值作为真实耗时。</p>
+      <p>数据参考： 纽约 TLC 等真实出租车行程数据。使用覆盖连续多月、大量行程的记录，说明各字段在出发时是否可获得。</p>
+      <p><a href="https://web.comp.polyu.edu.hk/csmlyiu/conf/KDD26_UNITE.pdf">参考论文：UNITE，KDD 2026</a>　<a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">纽约 TLC 数据入口</a></p>
+      <h3>4. 空间众包任务分配</h3>
+      <p>平台需要将分散在城市中的现场任务分配给能够到达并完成任务的人员。给定任务的位置、发布时间和完成时限，以及人员的位置和可用状态，决定每个任务由谁完成。请自行设计分配方法，在满足时间和移动约束的前提下，提高任务完成数量或收益，并考虑人员的移动成本。</p>
+      <p>数据参考： 采用相关论文使用的真实订单、签到或移动轨迹数据，保留真实的时间和空间分布。可参考 CAFE 使用的成都、海口订单数据；也可使用 Gowalla 签到数据构建任务与人员的时空记录，并说明构建规则。</p>
+      <p><a href="https://ijcai.org/proceedings/2025/459">参考论文：CAFE，IJCAI 2025</a>　<a href="https://snap.stanford.edu/data/loc-Gowalla.html">Gowalla 签到数据入口</a></p>
+      <h3>5. 稀疏 GPS 轨迹恢复</h3>
+      <p>车辆定位频率较低或定位中断时，只能获得一趟行程中的部分位置。给定保留下来的 GPS 点及时间戳，恢复缺失时刻的位置，得到更完整的行驶轨迹。请自行设计恢复方法，利用保留点之间的时间、空间关系，推断车辆在缺失时段如何移动。</p>
+      <p>数据参考： Porto 等研究使用的真实出租车轨迹数据集。使用大规模轨迹集合，从原始轨迹中按规则隐藏部分点，保留这些点作为评价恢复结果的依据；隐藏点不能作为方法的输入。</p>
+      <p><a href="https://arxiv.org/abs/2603.19474">参考论文：TRACE，WWW 2026</a>　<a href="https://archive.ics.uci.edu/dataset/339/taxi%2Bservice%2Btrajectory%2Bprediction%2Bchallenge%2Becml%2Bpkdd%2B2015">Porto 数据入口</a></p>
+      <h2>二、完成要求</h2>
+      <p>数据准备。 自行查找并使用真实的公开数据集，优先选择相关论文使用的数据，鼓励使用大规模数据集。可采用完整公开基准，或大型数据源中覆盖连续较长时段的完整数据。报告中写明数据来源、时间与空间范围、清洗规则及处理前后规模。</p>
+      <p>方法设计。 明确要解决的具体问题、输入和输出，自行选择并实现方法，说明主要步骤和设计理由。可以参考已有研究、使用现有工具，但应清楚交代本组完成了什么，引用他人方法或代码时注明来源。</p>
+      <p>任务完成与结果分析。 在所选数据集上完成任务，用适合该任务的指标和图表呈现实际结果，说明方法的效果及不足。</p>
+      <h2>三、提交材料</h2>
+      <p>每组通过腾讯问卷提交一个不超过 100 MB 的 ZIP 压缩包，内含代码、PPT 及可选报告，并填写选题及四位成员的姓名、学号。材料中的任务、数据、方法和结果应保持一致。截止时间为 2026 年 12 月 22 日中午 12:00（北京时间）。　<a href="https://wj.qq.com/s2/28957873/n94d/">腾讯问卷提交入口</a></p>
+      <table>
+      <thead>
+        <tr><th scope="col">材料</th><th scope="col">内容要求</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>代码</td><td>提交完成任务所需的代码和运行说明，写明环境依赖、数据获取与处理方式，以及生成主要结果的步骤。大型原始数据无需随代码提交，但应提供获取地址和使用范围。</td></tr>
+        <tr><td>汇报 PPT</td><td>讲清研究问题、数据规模、方法思路、主要结果和成员分工。</td></tr>
+        <tr><td>报告（可选）</td><td>说明问题背景、数据来源与处理、方法设计与实现、结果与分析，列出参考文献及每位成员的具体工作。</td></tr>
+      </tbody>
+      </table>
+      <h2>四、课堂答辩</h2>
+      <p>第 15 次课安排 7 组答辩，第 16 次课安排 3 组答辩。每组汇报 8 分钟、问答 2 分钟，共 10 分钟。具体汇报顺序另行通知。</p>
+      <p>汇报应围绕本组实际完成的工作，讲清楚解决了什么问题、为什么这样设计方法、得到了什么结果。小组自行安排主讲，所有组员均应到场，并准备回答有关方法、代码、结果及本人承担工作的问题。</p>
+      <h2>五、评分标准</h2>
+      <p>大作业满分 50 分，结合提交材料和课堂答辩评分。每位同学的成绩还将结合实际贡献、对项目的理解和现场回答情况确定。</p>
+      <table>
+      <thead>
+        <tr><th scope="col">评分项</th><th scope="col">分值</th><th scope="col">评价重点</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>问题理解与数据准备</td><td>10 分</td><td>问题与输入输出清楚；使用符合要求的真实数据，处理合理。</td></tr>
+        <tr><td>方法设计与实现</td><td>15 分</td><td>方法适合所选任务，设计理由清楚，代码能够完成任务，体现本组工作。</td></tr>
+        <tr><td>任务完成与结果分析</td><td>15 分</td><td>结果来自实际运行，评价方式合理，能结合数据和结果分析方法的效果与不足。</td></tr>
+        <tr><td>材料、汇报与答问</td><td>10 分</td><td>材料完整、表达清楚，能够解释方法、结果及本人承担的工作。</td></tr>
+      </tbody>
+      </table>
+      <p>使用他人资料、开源代码或 AI 辅助时，请说明使用方式，并核实相关内容。每位同学都应理解本组的方法与结果，能够解释自己提交的工作。</p>
+    </div>
+  </main>
+  <footer><div class="wrap">东北大学 · 时空数据分析与挖掘</div></footer>
+</body>
+</html>

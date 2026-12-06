@@ -1,6 +1,6 @@
 {
   "course": "时空数据分析与挖掘",
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "lectures": [
     {
       "number": 1,
@@ -123,7 +123,21 @@
       "page": "assignments/fleet-dispatch/index.html",
       "materials": "assignments/fleet-dispatch/index.html#materials",
       "readme": "assignments/fleet-dispatch/student/index.html",
-      "package": "assignments/fleet-dispatch/student-package.zip"
+      "package": "assignments/fleet-dispatch/student-package.zip",
+      "submission": "https://wj.qq.com/s2/28957937/qaaz/",
+      "upload_limit_mb": 20,
+      "deadline": "2026-12-27T20:00:00+08:00"
+    },
+    {
+      "id": "final-project",
+      "title": "期末大作业",
+      "status": "published",
+      "published": "2026-12-06",
+      "page": "assignments/final-project/index.html",
+      "task": "assignments/final-project/assignment.docx",
+      "submission": "https://wj.qq.com/s2/28957873/n94d/",
+      "upload_limit_mb": 100,
+      "deadline": "2026-12-22T12:00:00+08:00"
     }
   ]
 }
