@@ -1,6 +1,6 @@
 {
   "course": "时空数据分析与挖掘",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "lectures": [
     {
       "number": 1,
@@ -156,7 +156,7 @@
       "package": "assignments/fleet-dispatch/student-package.zip",
       "submission": "https://wj.qq.com/s2/28957937/qaaz/",
       "upload_limit_mb": 20,
-      "deadline": "2026-12-27T20:00:00+08:00"
+      "deadline": "2027-01-03T20:00:00+08:00"
     },
     {
       "id": "final-project",
@@ -167,7 +167,7 @@
       "task": "assignments/final-project/assignment.docx",
       "submission": "https://wj.qq.com/s2/28957873/n94d/",
       "upload_limit_mb": 100,
-      "deadline": "2026-12-22T12:00:00+08:00"
+      "deadline": "2026-12-22T18:00:00+08:00"
     }
   ]
 }
